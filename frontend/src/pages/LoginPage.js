@@ -30,14 +30,14 @@ const LoginPage = () => {
         <input
           className="input"
           type="text"
-          placeholder="Username"
+          placeholder="Username(amritanshusingh)"
           value={username}
           onChange={(e) => setUsername(e.target.value)}
         />
         <input
           className="input"
           type="password"
-          placeholder="Password"
+          placeholder="Password(12345)"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
         />
